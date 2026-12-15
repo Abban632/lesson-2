@@ -1,0 +1,6 @@
+print("welcome to codingal")
+print("12345678910")
+print("my name is ahmad abban\n","I am 13 year old")
+print("hello",5)
+print("welcome to", end=" ")
+print("welcome to my world")
